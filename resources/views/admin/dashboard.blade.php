@@ -7,8 +7,4 @@
 
 @include('layouts.card')
 
-
-
-
-
 @endsection

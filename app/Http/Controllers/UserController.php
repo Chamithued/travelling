@@ -36,9 +36,5 @@ class UserController extends Controller
         public function dashboard(){
         return view('admin.dashboard');
     }
-
-    public function packages(){
-        return view('admin.packages');
-    }
     
 }

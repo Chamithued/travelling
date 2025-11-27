@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\PackageController;
 use App\Http\Controllers\UserController;
 use Illuminate\Support\Facades\Route;
 
@@ -14,6 +15,7 @@ Route::middleware('auth')->group(
     function() {
         Route::get('/dashboard',[UserController::class,'dashboard']);
 
-        Route::get('/dashboard/packages',[UserController::class,'packages'])->name('admin.packages');
+        Route::get('/dashboard/packages',[PackageController::class,'showpackages'])->name('admin.packages');
+        Route::post('/dashboard/packages',[PackageController::class,'create'])->name('admin.createpackages');
     }
 );
